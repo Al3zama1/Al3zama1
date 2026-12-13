@@ -21,11 +21,12 @@ I build hands-on home labs to practice how networks and systems are designed, br
 
 Each lab has a full walkthrough on my knowledge base, with topology, configs, verification, and what I learned when something broke.
 
-| Lab                              | Focus                                                                                          | Write-up                                                                                   | Video       |
-| -------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ----------- |
-| Secure Multi-VLAN Office Network | VLANs, 802.1Q trunking, inter-VLAN routing, Network segmentation, VLSM, DHCP, Layer 2 security | [Walkthrough](https://learn.withabran.com/labs/portfolio/secure-multi-vlan-office-network) | Coming soon |
+| Lab                                                       | Focus                                                                                                    | Write-up                                                                                                             | Video       |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----------- |
+| Multi-VLAN Office Network                                 | VLANs, 802.1Q trunking, inter-VLAN routing, Network segmentation, VLSM, DHCP, Layer 2 security           | [Walkthrough](https://learn.withabran.com/labs/portfolio/multi-vlan-office-network/)                                 | Coming soon |
+| Active Directory Domain Build and Helpdesk Administration | Domain controller, Organizational Units, Security Groups, DHCP, DNS, Delegation of administrative rights | [Walkthrough](https://learn.withabran.com/labs/portfolio/active-directory-domain-build-and-helpdesk-administration/) | Coming soon |
 
-My lab setup combines physical Cisco routers and switches with EVE-NG/PNETLab for larger simulated topologies.
+My lab setup combines physical Cisco routers and switches with GNS3 for larger simulated topologies.
 
 ## 📚 Knowledge base
 
@@ -45,9 +46,9 @@ Source: [knowledge](https://github.com/Al3zama1/knowledge)
 
 **Tools:** Cisco IOS  · GNS3 · Wireshark · Python · Git
 
-## 🎥 YouTube
+%%## 🎥 YouTube
 
-On **Tech with Abran** I make explainer videos on networking topics and walkthroughs of my labs, so you can watch the build, the troubleshooting, and the fix.
+On **Tech with Abran** I make explainer videos on networking topics and walkthroughs of my labs, so you can watch the build, the troubleshooting, and the fix.%%
 
 ## 🔭 Currently
 
