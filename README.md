@@ -48,7 +48,7 @@ Source: [knowledge](https://github.com/Al3zama1/knowledge)
 
 ## 🎥 YouTube
 
-On **Tech with Abran** I make explainer videos on networking topics and walkthroughs of my labs, so you can watch the build, the troubleshooting, and the fix.
+I am working on uploading videos to my [YouTube](https://www.youtube.com/@AbranLezama) channel where I mainly want to upload video walkthroughs of my labs and short tutorial videos on IT topics.
 
 ## 🔭 Currently
 
