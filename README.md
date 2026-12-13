@@ -6,7 +6,7 @@ I build hands-on home labs to practice how networks and systems are designed, br
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-withabran.com-0b6bcb?style=for-the-badge)](https://withabran.com)
 [![Knowledge base](https://img.shields.io/badge/Knowledge_base-learn.withabran.com-142033?style=for-the-badge)](https://learn.withabran.com)
-[![YouTube](https://img.shields.io/badge/YouTube-Tech_with_Abran-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TechWithAbran)
+[![YouTube](https://img.shields.io/badge/YouTube-@AbranLezama-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AbranLezama)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abranlezama)
 
 ---
