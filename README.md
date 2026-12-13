@@ -46,15 +46,15 @@ Source: [knowledge](https://github.com/Al3zama1/knowledge)
 
 **Tools:** Cisco IOS  · GNS3 · Wireshark · Python · Git
 
-%%## 🎥 YouTube
+## 🎥 YouTube
 
-On **Tech with Abran** I make explainer videos on networking topics and walkthroughs of my labs, so you can watch the build, the troubleshooting, and the fix.%%
+On **Tech with Abran** I make explainer videos on networking topics and walkthroughs of my labs, so you can watch the build, the troubleshooting, and the fix.
 
 ## 🔭 Currently
 
-- Building a Windows Server and Active Directory lab
 - Recording video walkthroughs for my existing labs
-- Writing new notes for the knowledge base
+- Designing new labs and writing new notes for the knowledge base
+- Recording short tutorial videos for my YouTube channel
 
 ## 📫 Get in touch
 
